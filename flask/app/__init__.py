@@ -7,7 +7,7 @@ from app.routes import user_routes, product_routes, order_routes, cart_routes
 def create_app():
     app = Flask(__name__)
     app.config.from_object('app.config.Config')
-    app.config["MONGO_URI"] = "mongodb+srv://happy2:ZFLmnSahwQXjSabv@cluster0.1bjwaes.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+    app.config["MONGO_URI"] = ""
     mongo.init_app(app)
 
     # Register blueprints
